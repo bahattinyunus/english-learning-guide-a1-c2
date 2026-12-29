@@ -15,9 +15,6 @@
 
 # 🚀 Sıfırdan İleriye Açık Kaynak İngilizce Öğrenme Rehberi (`A1 – C2`)
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **Geleneksel eğitim sisteminin yıllarca formül ezberleterek öğretemediği İngilizceyi; bilimsel dil edinim prensipleriyle (*Comprehensible Input, Active Recall, Spaced Repetition*), yapay zeka koçluğuyla ve gerçek hayat senaryolarıyla baştan inşa ediyoruz.**
 
 [![Seviye: A1-C2 Tam Kapsam](https://img.shields.io/badge/CEFR_Seviye-A1_%E2%86%92_C2_Tam_Kapsam-0066cc?style=for-the-badge&logo=bookstack&logoColor=white)](#-cefr-seviye-öz-değerlendirme-ve-sınav-eşdeğerlik-tablosu)
